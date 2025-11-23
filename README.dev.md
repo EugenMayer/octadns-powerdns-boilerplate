@@ -15,20 +15,23 @@ docker compose up -d
 This starts the default dev server with 
 
 auth:
-- auth-webapi on 38081 with password 'auth_secret' (any user)
-- dns port: 3081
+- auth-webapi on 38081 with password `auth_secret` (any user)
+- dns port: 3083
 
 recursor:
-- recorsor-webapi on 48082 with password 'recursor_secret' (any user)
+- recorsor-webapi on 48082 with password `recursor_secret` (any user)
 - dns port: 4053
 
 dnsdist:
-- dnsdis-webapi on 58083 with password 'auth_secret' (any user)
+- dnsdis-webapi on 58083 with password `auth_secret` (any user)
 - dns port: 5083
 
 Now you can deploy your dns records
 
 ```bash
+make init
+source venv/bin/activate
+
 make apply-dev
 # or
 octodns-sync --config-file=./examples/config/dev.yaml --doit
