@@ -16,3 +16,10 @@ You can use whatever you like as a provider. Jsut create your configs in './conf
 
 If you like to start locally, having a docker based PowerDNS server that you then configure with OctaDNS - see [README.dev.md](README.dev.md).
 In 2 minutes you have a running stack and can experiment with both, PowerDNS and OctaDNS.
+
+# Migration
+
+When you have existing DNS servers, which are supported by OctaDNS, but you did not deploy your entries using OctaDNS,
+e.g. either manually or via different tools - but you now want to migrate to octa - there are tools for that.
+
+See [README.migration.md](README.migration.md) for more
