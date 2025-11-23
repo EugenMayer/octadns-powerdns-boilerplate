@@ -1,0 +1,14 @@
+---
+# see https://octodns.readthedocs.io/en/latest/records.html
+'':
+  ttl: 60
+  type: A
+  values:
+    - 10.10.10.10
+'*.sub1':
+  type: A
+  values:
+    - 10.10.11.11
+'alias':
+  type: CNAME
+  value: test.local.

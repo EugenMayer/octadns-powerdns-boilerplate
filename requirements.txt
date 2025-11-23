@@ -1,0 +1,6 @@
+# https://github.com/octodns/octodns/tags
+octodns==1.13.0
+# https://github.com/octodns/octodns-powerdns/tags
+octodns-powerdns==1.0.0
+# https://pypi.org/project/requests/
+requests==2.32.5

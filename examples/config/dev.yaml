@@ -1,0 +1,27 @@
+---
+providers:
+  config_dev:
+    class: octodns.provider.yaml.YamlProvider
+    directory: ./examples/records/dev
+    default_ttl: 3600
+    enforce_order: True
+  ## The powerdns config here is the default dev config from https://EugenMayer/docker-boilerplate-powerdns
+  powerdns_dev:
+    class: octodns_powerdns.PowerDnsProvider
+    # The host on which PowerDNS-auth api is listening (required)
+    host: localhost
+    # The port on which PowerDNS-auth api is listening (optional, default 8081)
+    port: 38081
+    api_key: auth_secret
+    # The api key that grans access (required, example is using an env var)
+    #api_key: env/POWERDNS_API_KEY
+
+zones:
+  # This is a dynamic zone config. The source(s), here `config`, will be
+  # queried for a list of zone names and each will dynamically be set up to
+  # match the dynamic entry.
+  '*':
+    sources:
+      - config_dev
+    targets:
+      - powerdns_dev
