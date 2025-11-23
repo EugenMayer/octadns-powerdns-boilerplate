@@ -2,7 +2,7 @@
 
 Start a local powerdns dev-stack
 
-See https://EugenMayer/docker-boilerplate-powerdns under Testing
+See https://EugenMayer/docker-boilerplate-powerdns under Testing or just run:
 
 
 ```bash
